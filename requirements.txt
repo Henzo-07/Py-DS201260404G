@@ -1,3 +1,5 @@
-pandas as pd 
-scikit-learn
+These are the libraries used for the machine Learning Project that focuses on creating a model that can predict customer segmentation 
 joblib as jb 
+numpy as np 
+pandas as pd 
+streamlit as st 
