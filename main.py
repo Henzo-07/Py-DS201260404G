@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import joblib  # or 'import pickle' depending on how you saved your model
+import joblib  
 import numpy as np
 
 
